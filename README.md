@@ -1,8 +1,6 @@
 # 🏭 FactoryTree — Gestion hiérarchique d'une usine intelligente
 
-> **Projet 5** — Programmation C++ avancée (C++17 + Qt6 + SQLite)  
-> Design Pattern principal : **Composite**  
-> Design Pattern secondaire : **Iterator**
+
 
 ---
 
@@ -561,9 +559,9 @@ Projet académique — **usage pédagogique uniquement**.
 
 | | Nom | Contact |
 |---|---|---|
-| **Personne A** | *[Votre nom]* | *[email]* |
-| **Personne B** | *[Nom du binôme]* | *[email]* |
+| **Personne A** | *[TABOUBI Med Aziz]* | *[Tibouaziz2004@gmail.com]* |
+| **Personne B** | *[HBIBI Med Amin]* | *[hbibiiamin8@gmail.com]* |
 
 ---
 
-*Dernière mise à jour : [date]*
+*Dernière mise à jour : [27/12/2026]*

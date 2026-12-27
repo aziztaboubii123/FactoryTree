@@ -24,3 +24,18 @@ moc_*.h
 # Système
 .DS_Store
 Thumbs.db
+# Dossiers générés par windeployqt
+generic/
+iconengines/
+imageformats/
+networkinformation/
+platforms/
+sqldrivers/
+styles/
+tls/
+translations/
+
+# DLL Qt et exécutable
+Qt6*.dll
+factorytree.exe
+*.dll
